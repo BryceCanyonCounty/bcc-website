@@ -1,0 +1,857 @@
+[
+  {
+    "id": "bcc-acidtrip",
+    "title": "BCC Acid Trip",
+    "description": "Adds configurable usable drug items that trigger a timed screen-effect high, with a 1 in 4 chance of a bad trip full of hallucination events. Requires VORP Core, VORP Inventory, bcc-utils and weathersync.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.0",
+    "updated": "2025-01-26",
+    "stars": 4,
+    "link": "https://github.com/BryceCanyonCounty/bcc-acidtrip"
+  },
+  {
+    "id": "bcc-ai",
+    "title": "BCC AI",
+    "description": "Server-side API that lets other resources generate text through ChatGPT, Google Gemini, Mistral AI or AI Horde using their own API keys.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.2",
+    "updated": "2025-01-26",
+    "stars": 5,
+    "link": "https://github.com/BryceCanyonCounty/bcc-ai"
+  },
+  {
+    "id": "bcc-anticheat",
+    "title": "BCC Anti-Cheat",
+    "description": "Anti-cheat and abuse prevention for VORP servers: AFK and spam-click kicks, network and speed checks, resource injection and XSS prevention on connect, and blacklists for objects, weapons and health hacks, with Discord webhook logging.",
+    "category": "admin",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.3.1",
+    "updated": "2025-01-26",
+    "stars": 23,
+    "link": "https://github.com/BryceCanyonCounty/bcc-anticheat"
+  },
+  {
+    "id": "bcc-banks",
+    "title": "BCC Banks",
+    "description": "Banking system for VORP with multiple accounts per bank, shared access levels, transfers, safety deposit boxes backed by vorp_inventory, a gold exchange, loans with admin approval and a check system. Uses NPC tellers, door locks and feather-menu, and creates its tables automatically.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.6.0",
+    "updated": "2026-08-08",
+    "stars": 12,
+    "link": "https://github.com/BryceCanyonCounty/bcc-banks"
+  },
+  {
+    "id": "bcc-bin",
+    "title": "BCC Bin",
+    "description": "Spawns trash bins at random configured locations that players can search for money, weapons or items; a used bin moves to another location after a cooldown. Optional ox_target and ox_lib notification support.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.0",
+    "updated": "2025-12-21",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-bin"
+  },
+  {
+    "id": "bcc-blindfold",
+    "title": "BCC Blindfold",
+    "description": "Lets players blindfold the nearest player or themselves through commands or a usable item, with a configurable chance to break free. Seeds the blindfold item into the database on first start.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.0",
+    "updated": "2025-10-24",
+    "stars": 11,
+    "link": "https://github.com/BryceCanyonCounty/bcc-blindfold"
+  },
+  {
+    "id": "bcc-boats",
+    "title": "BCC Boats",
+    "description": "Boat ownership for VORP: buy and sell boats at shops, portable canoes, steam engine speed and fuel management, condition and repairs, per-boat inventories, anchors, naming and trading. Includes a Guarma boat shop and an option to stop NPC boats from spawning.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.1.4",
+    "updated": "2026-02-14",
+    "stars": 13,
+    "link": "https://github.com/BryceCanyonCounty/bcc-boats"
+  },
+  {
+    "id": "bcc-camp",
+    "title": "BCC Camp",
+    "description": "Lets players set up a tent with a bedroll via command, decorate the camp with props from a menu, store items in a camp chest and optionally fast travel between camps.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.2.1",
+    "updated": "2025-12-23",
+    "stars": 5,
+    "link": "https://github.com/BryceCanyonCounty/bcc-camp"
+  },
+  {
+    "id": "bcc-cfx-parser",
+    "title": "BCC CFX Parser",
+    "description": "Node.js script that downloads the public Cfx server list, fetches details for every server and tallies player counts and resource usage for FiveM and RedM, writing the results to JSON files.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": null,
+    "updated": "2023-07-04",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-cfx-parser"
+  },
+  {
+    "id": "bcc-chat",
+    "title": "BCC Chat",
+    "description": "Vue-based chat replacement with General, OOC, Other, Announcements and Admin tabs, history persisted in MySQL, Discord role tags and admin-only channels.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.0",
+    "updated": "2026-08-04",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-chat"
+  },
+  {
+    "id": "bcc-cli",
+    "title": "BCC CLI",
+    "description": "Node.js command-line tool that scaffolds new RedM Lua resources (fxmanifest, client, server, config, locale and optional simple NUI) and can add or remove resources.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.1.1",
+    "updated": "2025-01-26",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-cli"
+  },
+  {
+    "id": "bcc-colormap",
+    "title": "BCC Color Map",
+    "description": "Lets admins color or hide map regions (states, districts, towns, bounty regions, Guarma and more) from an in-game /colormap menu, saving changes to the database and pushing them to all clients.",
+    "category": "world",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.0",
+    "updated": "2026-08-28",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-colormap"
+  },
+  {
+    "id": "bcc-corehud",
+    "title": "BCC Core HUD",
+    "description": "Vue 3 HUD for player and horse cores (health, stamina, hunger, thirst, stress, temperature, cleanliness), money, gold, voice range and mailbox count, with an in-game layout and color editor. Includes optional hunger/thirst decay and consumable item configs.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.9.3",
+    "updated": "2026-06-04",
+    "stars": 3,
+    "link": "https://github.com/BryceCanyonCounty/bcc-corehud"
+  },
+  {
+    "id": "bcc-craft",
+    "title": "BCC Craft",
+    "description": "Crafting system where players unlock recipe categories with Craft Books and earn XP to unlock higher-tier recipes. Checks materials and inventory space before crafting and uses feather-menu and feather-progressbar.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.4.0",
+    "updated": "2026-12-06",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-craft"
+  },
+  {
+    "id": "bcc-crypt",
+    "title": "BCC Crypt",
+    "description": "Lua library for UUID v4 generation, Base64 and RC4 encoding, SHA-1/SHA-2/SHA-3/BLAKE2/BLAKE3 hashing and zlib compression.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.0",
+    "updated": "2025-02-02",
+    "stars": 4,
+    "link": "https://github.com/BryceCanyonCounty/bcc-crypt",
+    "legacy": true,
+    "legacyNote": "Now part of BCC Utils."
+  },
+  {
+    "id": "bcc-customblips",
+    "title": "BCC Custom Blips",
+    "description": "Places map blips at configured coordinates with custom names, sprites, colors and visibility distance, optionally restricted to certain jobs or groups.",
+    "category": "world",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.0.0",
+    "updated": "2025-03-09",
+    "stars": 4,
+    "link": "https://github.com/BryceCanyonCounty/bcc-customblips"
+  },
+  {
+    "id": "bcc-deferralcards",
+    "title": "BCC Deferral Cards",
+    "description": "Server library that wraps Microsoft Adaptive Cards JSON into functions so resources can build interactive connection (deferral) screens.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.0",
+    "updated": "2023-09-26",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-deferralcards"
+  },
+  {
+    "id": "bcc-discord",
+    "title": "BCC Discord",
+    "description": "Server library for sending Discord webhook messages, including embeds, from other resources.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.0",
+    "updated": "2023-09-26",
+    "stars": 4,
+    "link": "https://github.com/BryceCanyonCounty/bcc-discord",
+    "legacy": true,
+    "legacyNote": "Now part of BCC Utils."
+  },
+  {
+    "id": "bcc-documents",
+    "title": "BCC Documents",
+    "description": "Adds an ID card and mining, hunting, lumber and gold-panning licences that players can renew, show to others and update with an ID photo, with item images included.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v0.1.0",
+    "updated": "2025-12-21",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-documents"
+  },
+  {
+    "id": "bcc-doorlocks",
+    "title": "BCC Door Locks",
+    "description": "Admins create lockable doors in-game by aiming at them; each door can allow up to three jobs, specific character IDs and its own key item, and can be lockpicked via bcc-minigames.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.3.2",
+    "updated": "2026-08-07",
+    "stars": 10,
+    "link": "https://github.com/BryceCanyonCounty/bcc-doorlocks"
+  },
+  {
+    "id": "bcc-farming",
+    "title": "BCC Farming",
+    "description": "Persistent, server-validated farming: plant, water (through bcc-water), fertilize and harvest crops, with soil, tool, job, location, town and per-character limits, and optional house-property planting rules.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v3.0.0",
+    "updated": "2026-08-02",
+    "stars": 17,
+    "link": "https://github.com/BryceCanyonCounty/bcc-farming"
+  },
+  {
+    "id": "bcc-goldpanning",
+    "title": "BCC Gold Panning",
+    "description": "Gold panning at rivers using a placeable wash table, mud buckets and a bcc-minigames skill check, with river location checks on item use and configurable rewards.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.2",
+    "updated": "2025-12-21",
+    "stars": 4,
+    "link": "https://github.com/BryceCanyonCounty/bcc-goldpanning"
+  },
+  {
+    "id": "bcc-guarma",
+    "title": "BCC Guarma",
+    "description": "Boat travel network between Saint Denis, Annesburg, Blackwater and Guarma, with tickets paid in cash, gold or items, port hours, job restrictions and a feather-menu return menu on Guarma.",
+    "category": "world",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.0.0",
+    "updated": "2025-12-21",
+    "stars": 6,
+    "link": "https://github.com/BryceCanyonCounty/bcc-guarma"
+  },
+  {
+    "id": "bcc-holidays",
+    "title": "BCC Holidays",
+    "description": "Seasonal holiday content: placeable display props such as trees and scarecrows, hidden gift boxes that give random items, and weathersync support for permanent snow. Includes a dev mode for placing new locations.",
+    "category": "world",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.2",
+    "updated": "2025-01-26",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-holidays"
+  },
+  {
+    "id": "bcc-housing",
+    "title": "BCC Housing",
+    "description": "Player housing with admin-created houses, purchasable furniture, per-house inventories, a tax ledger, access sharing, player-to-player sales and a built-in hotel system. Uses PolyZone and bcc-doorlocks.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.5.0",
+    "updated": "2026-08-28",
+    "stars": 16,
+    "link": "https://github.com/BryceCanyonCounty/bcc-housing"
+  },
+  {
+    "id": "bcc-job-alerts",
+    "title": "BCC Job Alerts",
+    "description": "Job-based alert system: commands such as /alertdoctor and /alertpolice notify on-duty players of a job and grade and place a temporary map blip at the caller. Custom alerts can be added in the config.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.2.6",
+    "updated": "2026-06-04",
+    "stars": 9,
+    "link": "https://github.com/BryceCanyonCounty/bcc-job-alerts"
+  },
+  {
+    "id": "bcc-jobmenu",
+    "title": "BCC Job Menu",
+    "description": "Menu that lets players switch between configured jobs and job grades at set locations, with a delay between changes. Uses feather-menu.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.1.0",
+    "updated": "2026-02-08",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-jobmenu"
+  },
+  {
+    "id": "bcc-law",
+    "title": "BCC Law",
+    "description": "Police script for VORP with multi-job support, on/off duty, billing and fines, community service, manual or automatic jail, badge toggle and cabinets.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.0",
+    "updated": "2025-12-21",
+    "stars": 6,
+    "link": "https://github.com/BryceCanyonCounty/bcc-law"
+  },
+  {
+    "id": "bcc-legendaries",
+    "title": "BCC Legendaries",
+    "description": "Legendary animal hunting with 63 configured hunts, NPC encounters, a trust/level progression system, shops and Discord logging. Creates and migrates its database tables automatically.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v3.0.1",
+    "updated": "2025-12-21",
+    "stars": 9,
+    "link": "https://github.com/BryceCanyonCounty/bcc-legendaries"
+  },
+  {
+    "id": "bcc-loadscreen",
+    "title": "BCC Loadscreen",
+    "description": "Replaces the RedM loading screen with a configurable background (local or web image, local video or YouTube), local audio, loading spinners and an elapsed-time counter.",
+    "category": "admin",
+    "frameworks": [
+      "standalone",
+      "feather"
+    ],
+    "release": "v1.2.0",
+    "updated": "2025-10-05",
+    "stars": 16,
+    "link": "https://github.com/BryceCanyonCounty/bcc-loadscreen"
+  },
+  {
+    "id": "bcc-loadscreen-helper",
+    "title": "BCC Loadscreen Helper",
+    "description": "Client companion for bcc-loadscreen that reports when the player has spawned so the loading screen can be dismissed.",
+    "category": "admin",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.1",
+    "updated": "2023-09-26",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-loadscreen-helper"
+  },
+  {
+    "id": "bcc-mailbox",
+    "title": "BCC Mailbox",
+    "description": "In-game mail: players register a mailbox with a postal code, send and receive messages at configured mailbox locations, keep a contact list and reply from the inbox, with configurable fees.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.1",
+    "updated": "2025-12-21",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-mailbox"
+  },
+  {
+    "id": "bcc-map",
+    "title": "BCC Map",
+    "description": "Restricts opening the world map to players who carry one of the configured items, with an option to consume the item on use.",
+    "category": "world",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.2",
+    "updated": "2025-12-21",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-map"
+  },
+  {
+    "id": "bcc-medical",
+    "title": "BCC Medical",
+    "description": "Player and NPC medic system: injury checks, bleeding from knife and gunshot wounds, bandages and stitches, doctor offices, revive items and a paid NPC doctor players can call with a command.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.0",
+    "updated": "2026-06-28",
+    "stars": 5,
+    "link": "https://github.com/BryceCanyonCounty/bcc-medical"
+  },
+  {
+    "id": "bcc-minigames",
+    "title": "BCC Minigames",
+    "description": "NUI minigame library for other resources: rock paper scissors, lock picking, skill check, hammer timing, cow milking and a 3D dice roller.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.8",
+    "updated": "2026-08-11",
+    "stars": 4,
+    "link": "https://github.com/BryceCanyonCounty/bcc-minigames"
+  },
+  {
+    "id": "bcc-nazar",
+    "title": "BCC Nazar",
+    "description": "Spawns Madam Nazar at a random location each restart; she sells and buys items and gives out treasure hunts with global cooldowns. Also adds collectible cards placed around the map that can be viewed and packed into boxes.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.8.0",
+    "updated": "2025-12-21",
+    "stars": 11,
+    "link": "https://github.com/BryceCanyonCounty/bcc-nazar"
+  },
+  {
+    "id": "bcc-oil",
+    "title": "BCC Oil",
+    "description": "Oil company job with levels, oil and supply delivery missions in owned wagons, plus criminal missions to steal oil wagons or rob the company that lower the company trust level.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.3.2",
+    "updated": "2025-12-21",
+    "stars": 9,
+    "link": "https://github.com/BryceCanyonCounty/bcc-oil"
+  },
+  {
+    "id": "bcc-pets",
+    "title": "BCC Pets",
+    "description": "Configurable pet shops where players buy pets (optionally job-locked) that follow them, with a /pet interaction menu and multiple locales.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.0",
+    "updated": "2025-12-21",
+    "stars": 16,
+    "link": "https://github.com/BryceCanyonCounty/bcc-pets"
+  },
+  {
+    "id": "bcc-playerblips",
+    "title": "BCC Player Blips",
+    "description": "Shows live map blips for all online players, updated on a configurable interval.",
+    "category": "world",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": null,
+    "updated": "2023-05-03",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-playerblips",
+    "legacy": true,
+    "legacyNote": "No longer actively maintained."
+  },
+  {
+    "id": "bcc-popdensity",
+    "title": "BCC Population Density",
+    "description": "Applies configurable ambient ped, human, animal and vehicle density multipliers, synced from the server to each player.",
+    "category": "world",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.0",
+    "updated": "2025-09-20",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-popdensity"
+  },
+  {
+    "id": "bcc-portals",
+    "title": "BCC Portals",
+    "description": "Fast travel from ticket-seller NPCs, with distance-based travel time and prices, cash/gold/free currency per shop, shop hours, job restrictions and Discord logging.",
+    "category": "world",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.4.0",
+    "updated": "2025-12-21",
+    "stars": 4,
+    "link": "https://github.com/BryceCanyonCounty/bcc-portals"
+  },
+  {
+    "id": "bcc-posse",
+    "title": "BCC Posse",
+    "description": "Lets players create a posse with /posse, invite members and manage the group.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.2",
+    "updated": "2025-01-26",
+    "stars": 5,
+    "link": "https://github.com/BryceCanyonCounty/bcc-posse"
+  },
+  {
+    "id": "bcc-ranch",
+    "title": "BCC Ranch",
+    "description": "Player-owned ranches created by admins, with cows, pigs, goats and chickens to buy, herd, feed, butcher and sell, condition-based chores using bcc-minigames, employees, ranch inventory and taxes.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.7.2",
+    "updated": "2026-06-15",
+    "stars": 23,
+    "link": "https://github.com/BryceCanyonCounty/bcc-ranch"
+  },
+  {
+    "id": "bcc-reports",
+    "title": "BCC Reports",
+    "description": "Players submit player, bug, staff or other reports from an in-game menu; admins review and act on them and new reports are sent to a Discord webhook.",
+    "category": "admin",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v0.0.3",
+    "updated": "2025-12-21",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-reports"
+  },
+  {
+    "id": "bcc-rewards",
+    "title": "BCC Rewards",
+    "description": "Rewards hub combining coupon codes, interval-based Discord role rewards, a Tebex VIP purchase queue with offline claims, and a monthly battlepass with normal and premium tracks.",
+    "category": "admin",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.0",
+    "updated": "2026-08-28",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-rewards"
+  },
+  {
+    "id": "bcc-robbery",
+    "title": "BCC Robbery",
+    "description": "Configurable robbery locations started by shooting a gun nearby: survive a timer and optional enemy NPCs, then lockpick loot boxes for cash, gold, rol or items. Can alert police through bcc-job-alerts.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.2",
+    "updated": "2025-12-21",
+    "stars": 6,
+    "link": "https://github.com/BryceCanyonCounty/bcc-robbery"
+  },
+  {
+    "id": "bcc-saloons",
+    "title": "BCC Saloons",
+    "description": "Brewing system with placeable stills and barrels for fermenting mash and distilling alcohol and moonshine in timed stages, with smoke effects while brewing.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.0",
+    "updated": "2025-12-21",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-saloons"
+  },
+  {
+    "id": "bcc-scene",
+    "title": "BCC Scene",
+    "description": "Lets players place, edit and remove floating scene text in the world via commands or hotkeys, stored in JSON or the database, with optional job/admin locks.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp",
+      "rsg"
+    ],
+    "release": "v2.3.0",
+    "updated": "2026-10-16",
+    "stars": 12,
+    "link": "https://github.com/BryceCanyonCounty/bcc-scene"
+  },
+  {
+    "id": "bcc-sellNPC",
+    "title": "BCC Sell NPC",
+    "description": "Players sell configured items to ambient NPCs outdoors with random acceptance, sell limits and job restrictions, and law enforcement is alerted with a temporary blip.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.0",
+    "updated": "2025-12-21",
+    "stars": 1,
+    "link": "https://github.com/BryceCanyonCounty/bcc-sellNPC"
+  },
+  {
+    "id": "bcc-serverpassword",
+    "title": "BCC Server Password",
+    "description": "Prompts connecting players for a server password using an adaptive card, with a kick timer, limited retries, a ban after too many failures and a bypass for configured user groups.",
+    "category": "admin",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.1.1",
+    "updated": "2026-06-17",
+    "stars": 5,
+    "link": "https://github.com/BryceCanyonCounty/bcc-serverpassword"
+  },
+  {
+    "id": "bcc-shops",
+    "title": "BCC Shops",
+    "description": "NPC and player-owned shops created and edited entirely from an in-game menu, with item and weapon categories, stock, ledgers, NPC customer simulation and Discord logging.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.2.3",
+    "updated": "2026-04-26",
+    "stars": 0,
+    "link": "https://github.com/BryceCanyonCounty/bcc-shops"
+  },
+  {
+    "id": "bcc-society",
+    "title": "BCC Society",
+    "description": "Business/society management: create societies with their own job, ranks, employees, upgradable inventories, ledger, billing, taxes and blip, managed through admin and owner menus.",
+    "category": "economy",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.4.1",
+    "updated": "2025-12-21",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-society"
+  },
+  {
+    "id": "bcc-stables",
+    "title": "BCC Stables",
+    "description": "Stables for buying, selling, customizing and caring for horses, with tack shop, per-horse inventory, trainer job and horse training, trading between players, saved health and stamina, and a horse reviver.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.7.4",
+    "updated": "2026-12-06",
+    "stars": 13,
+    "link": "https://github.com/BryceCanyonCounty/bcc-stables"
+  },
+  {
+    "id": "bcc-stashes",
+    "title": "BCC Stashes",
+    "description": "Placeable and pickup-able storage chests plus fixed storage spots, with job/grade access control, item blacklists and automatic database migrations.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.0.0",
+    "updated": "2025-12-21",
+    "stars": 4,
+    "link": "https://github.com/BryceCanyonCounty/bcc-stashes"
+  },
+  {
+    "id": "bcc-train",
+    "title": "BCC Train",
+    "description": "Train ownership and operation: buy, spawn and drive trains with track switching, fuel and repairs, train inventories, delivery missions and lockpicking, plus server-side rate limiting.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v2.1.1",
+    "updated": "2026-07-21",
+    "stars": 12,
+    "link": "https://github.com/BryceCanyonCounty/bcc-train"
+  },
+  {
+    "id": "bcc-userlog",
+    "title": "BCC User Log",
+    "description": "Tracks player sessions and total playtime, shows daily, weekly and monthly leaderboards, and gives admins a /userlog menu with player identifiers and history, plus connect/disconnect webhooks.",
+    "category": "admin",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.1.1",
+    "updated": "2026-06-04",
+    "stars": 2,
+    "link": "https://github.com/BryceCanyonCounty/bcc-userlog"
+  },
+  {
+    "id": "bcc-utils",
+    "title": "BCC Utils",
+    "description": "Core developer library used by most BCC resources: blips, prompts, peds, objects, keys, RPC, Discord webhooks, GitHub version checks, database and file helpers, instances, hashing, UUIDs and compression.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.4.1",
+    "updated": "2026-07-23",
+    "stars": 7,
+    "link": "https://github.com/BryceCanyonCounty/bcc-utils"
+  },
+  {
+    "id": "bcc-vehiclefixes",
+    "title": "BCC Vehicle Fixes",
+    "description": "Removes stuck wagons along with their horses, passengers and attached props such as padlocks, and stops NPC boats from spawning.",
+    "category": "world",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v2.0.2",
+    "updated": "2025-11-20",
+    "stars": 9,
+    "link": "https://github.com/BryceCanyonCounty/bcc-vehiclefixes"
+  },
+  {
+    "id": "bcc-versioner",
+    "title": "BCC Versioner",
+    "description": "Server library for checking a resource version against GitHub releases or a version file.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.0",
+    "updated": "2023-09-26",
+    "stars": 3,
+    "link": "https://github.com/BryceCanyonCounty/bcc-versioner",
+    "legacy": true,
+    "legacyNote": "Now part of BCC Utils."
+  },
+  {
+    "id": "bcc-vue-boilerplate",
+    "title": "BCC Vue Boilerplate",
+    "description": "Starter template for RedM NUI resources using Vue 3, Vue Router, Pinia and Tailwind, with hot reload during development and a GitHub Actions release workflow.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.2.0",
+    "updated": "2024-10-19",
+    "stars": 11,
+    "link": "https://github.com/BryceCanyonCounty/bcc-vue-boilerplate"
+  },
+  {
+    "id": "bcc-wagons",
+    "title": "BCC Wagons",
+    "description": "Wagon shops for buying, selling, naming and trading wagons, with per-wagon inventories, call key, condition and repairs, job-limited purchases and a wainwright job.",
+    "category": "roleplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.3.1",
+    "updated": "2025-12-21",
+    "stars": 3,
+    "link": "https://github.com/BryceCanyonCounty/bcc-wagons"
+  },
+  {
+    "id": "bcc-water",
+    "title": "BCC Water",
+    "description": "Water system for VORP: fill canteens, bottles and buckets at pumps and natural water, drink and wash, purify dirty water, and treat sickness from unsafe water. Containers lose durability over time.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v3.0.0",
+    "updated": "2026-08-02",
+    "stars": 11,
+    "link": "https://github.com/BryceCanyonCounty/bcc-water"
+  },
+  {
+    "id": "bcc-waves",
+    "title": "BCC Waves",
+    "description": "Defense missions at configured sites where players hold off waves of enemy NPCs, then loot cash, gold and items, with cooldowns and optional job restrictions.",
+    "category": "gameplay",
+    "frameworks": [
+      "vorp"
+    ],
+    "release": "v1.0.1",
+    "updated": "2025-12-21",
+    "stars": 0,
+    "link": "https://github.com/BryceCanyonCounty/bcc-waves"
+  },
+  {
+    "id": "bcc-zonenotify",
+    "title": "BCC Zone Notify",
+    "description": "Shows an on-screen notification with the district, town, state, time and temperature when a player enters a new zone, with optional sprite drawing.",
+    "category": "world",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v1.0.0",
+    "updated": "2025-01-26",
+    "stars": 0,
+    "link": "https://github.com/BryceCanyonCounty/bcc-zonenotify"
+  },
+  {
+    "id": "rdr3-nativedb-data",
+    "title": "RDR3 Native DB Data",
+    "description": "Community-maintained data set of RDR3 natives with Lua, JS and C# examples, plus object, blip and control data, used to power RedLookup.com.",
+    "category": "developer",
+    "frameworks": [
+      "standalone"
+    ],
+    "release": "v2.0.1",
+    "updated": "2024-06-26",
+    "stars": 16,
+    "link": "https://github.com/BryceCanyonCounty/rdr3-nativedb-data"
+  }
+]
