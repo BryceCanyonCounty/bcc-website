@@ -1,92 +1,111 @@
 # BCC Website
 
-> This is the codebase that drives bcc-scripts.com
-
-## Support & collaboration
-
-## Dependencies
-
-- [nodejs ^14.18.0](https://nodejs.org/)
+> The codebase behind [bcc-scripts.com](https://bcc-scripts.com): resources, developer docs, icons and team for Bryce Canyon County Scripts.
 
 ## Stack
 
-- [Vue 3.2](https://vuejs.org/)
-- [Pinia 2.0](https://pinia.vuejs.org/)
-- [Router 4.1](https://router.vuejs.org/)
-- [Tailwind CSS 3.1](https://tailwindcss.com/)
-- eslint 8.5
-- prettier 2.5
-- [vite-svg-loader](https://github.com/jpkleemans/vite-svg-loader)
+- [Nuxt 4](https://nuxt.com/) (static generation, deployed to GitHub Pages)
+- [Nuxt Content 3](https://content.nuxt.com/) for the Markdown docs
+- Plain CSS with a small theme in `app/assets/css/main.css` (no CSS framework)
+- Self-hosted fonts via Fontsource (Inter, Bitter, JetBrains Mono)
 
-## Install
+## Requirements
 
-```
-npm
-```
+- [Node.js](https://nodejs.org/) 22.5 or newer (Nuxt Content uses Node's built-in SQLite)
 
-## Run / Develop
+## Develop
 
-```
-
+```bash
+npm install
 npm run dev
-
 ```
+
+Then open http://localhost:3000.
 
 ## Build
 
+```bash
+npm run generate   # static site in .output/public
+npm run preview    # serve the generated site locally
 ```
 
-npm run generate
+Pushing to `main` runs `.github/workflows/release.yml`, which generates the site and deploys it to GitHub Pages.
+
+## Project layout
 
 ```
-
-## Preview
-
+app/
+  pages/          index, resources, docs, icons, team
+  components/     header, footer, cards, icons, canyon artwork
+  data/           JSON and JS that feed the pages (see below)
+  assets/css/     the site theme
+  error.vue       404 page, also forwards old URLs (data/redirects.js)
+content/docs/     one Markdown file per documented resource
+public/           logo, favicons, servericons/ and the icon bundle
+parser/           script that rebuilds app/data/icons.json from public/servericons
 ```
 
-npm run preview
+## Editing content
 
+### Resources: `app/data/resources.json`
+
+An array with one entry per resource:
+
+```json
+{
+  "id": "bcc-stables",
+  "title": "BCC Stables",
+  "description": "One or two plain sentences on what it does.",
+  "category": "roleplay",
+  "frameworks": ["vorp"],
+  "release": "v1.7.4",
+  "updated": "2026-12-06",
+  "stars": 13,
+  "link": "https://github.com/BryceCanyonCounty/bcc-stables"
+}
 ```
 
-## Lint
+- `category` is one of `gameplay`, `economy`, `roleplay`, `world`, `admin`, `developer` (labels live in `app/data/site.js`).
+- `frameworks` uses `vorp`, `rsg`, `feather`, `standalone`.
+- Optional `"legacy": true` with a `legacyNote` marks a resource that is superseded or no longer maintained.
+- A resource gets a **Docs** button automatically when `content/docs/<id>.md` exists.
 
+### Docs: `content/docs/<id>.md`
+
+Plain Markdown with frontmatter. The file name must match the resource `id`.
+
+```md
+---
+title: BCC Stables
+description: One sentence shown under the title and on the docs index.
+version: 1.7.4
+repo: https://github.com/BryceCanyonCounty/bcc-stables
+---
+
+Intro paragraph (the title is rendered for you, so don't add an H1).
+
+## Section
+
+### functionName
 ```
 
-npm run lint
+`##` and `###` headings appear in the "On this page" sidebar.
 
+### Team: `app/data/team.json`
+
+Groups of members (`Developers`, `Design & Staff`, `Retired`). Each member has `username`, `position`, `avatar` and optional `github`, `youtube` and `twitch` links. A group with `"small": true` renders compactly.
+
+### Icons
+
+Add PNGs to `public/servericons/`, then rebuild the list:
+
+```bash
+cd parser
+npm run icon
 ```
 
-## How to Add/Edit content
+This rewrites `app/data/icons.json`. Remember to refresh `public/servericonsbundle.zip` too.
 
-- `data/team.json` Feeds the team page data.
+## Contributing
 
-  - "username": The name to display for the team member
-  - "position": The position of the team member
-  - "avatar": A URL/link to a picture for the member
-  - "github": A URL/link to the members github (optional)
-  - "youtube": A URL/link to the members youtube (optional)
-  - "twitch": A URL/link to the members twitch (optional)
-
-- `data/resources.json` Feeds the resources page
-
-    ```json
-    "name-of-script": {
-        "image": "A URL/Link to an image for script (optional)",
-        "title": "A more presentable title for the script",
-        "description": "Describes the script",
-        "link": "A URL/Link for the script",
-        "categories": ["scripts"], -- a list of what categories this script is in options include ('scripts', 'utility', 'development')
-        "action": "what the button should say (optional)",
-        "docs": true or false -- This toggle if the resource should link to a docs page 
-    },
-    ```
-
-- `content/doc/*` Feeds the team page data.
-
-    This is a file based system that utilizes Markdown to make content management easier for documentation.
-
-    **Example:**
-    `content/docs/name-of-script` will create a docment page. You can then view this page by setting "docs": true, within the associated resource within `data/resources.json`.
-    
-    NOTE: `name-of-script` MUST match the resouce key within the `data/resources.json` file. 
-
+See [CONTRIBUTING.md](.github/CONTRIBUTING.md).
