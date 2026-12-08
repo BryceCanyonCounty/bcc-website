@@ -3,6 +3,8 @@ export const links = {
   discord: "https://discord.gg/GuwS7Y7PA3",
   discordInvite: "GuwS7Y7PA3",
   repo: "https://github.com/BryceCanyonCounty/bcc-website",
+  feather: "https://featherframework.net/",
+  featherDocs: "https://featherframework.net/guide",
 };
 
 export const nav = [
