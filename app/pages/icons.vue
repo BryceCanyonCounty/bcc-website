@@ -49,7 +49,7 @@
 import allIcons from "~/data/icons.json";
 import { links } from "~/data/site.js";
 
-useSeoMeta({
+usePageMeta({
   title: "Icons",
   description: "A free library of RedM server item and UI icons. Search, download single icons or the full bundle.",
 });
@@ -141,7 +141,7 @@ onBeforeUnmount(() => observer?.disconnect());
   height: 96px;
   border-radius: 10px;
   background:
-    radial-gradient(circle at 50% 40%, rgba(244, 233, 211, 0.07), transparent 70%),
+    radial-gradient(circle at 50% 40%, rgb(var(--tint-rgb) / 0.07), transparent 70%),
     var(--bg);
 }
 

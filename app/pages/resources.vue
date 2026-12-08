@@ -52,7 +52,8 @@
       </div>
     </section>
 
-    <section class="wrap grid-wrap">
+    <section class="wrap grid-wrap" aria-labelledby="results-title">
+      <h2 id="results-title" class="sr-only">Results</h2>
       <TransitionGroup v-if="filtered.length" tag="div" name="fade" class="grid">
         <ResourceCard v-for="r in filtered" :key="r.id" :resource="r" :docs-path="docsMap[r.id]" />
       </TransitionGroup>
@@ -68,7 +69,7 @@
 import resources from "~/data/resources.json";
 import { categories, frameworkLabels } from "~/data/site.js";
 
-useSeoMeta({
+usePageMeta({
   title: "Resources",
   description:
     "Browse every free, open-source RedM script from Bryce Canyon County Scripts: gameplay, economy, roleplay, world, admin and developer tools.",

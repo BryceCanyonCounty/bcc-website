@@ -63,7 +63,7 @@
 import team from "~/data/team.json";
 import { links } from "~/data/site.js";
 
-useSeoMeta({
+usePageMeta({
   title: "Team",
   description: "Meet the developers, designers and staff behind Bryce Canyon County Scripts.",
 });
