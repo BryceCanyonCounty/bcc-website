@@ -39,7 +39,7 @@
 <script setup>
 import { links } from "~/data/site.js";
 
-useSeoMeta({
+usePageMeta({
   title: "Docs",
   description: "Developer documentation for BCC Scripts resources: BCC Utils, Minigames, Versioner and more.",
 });

@@ -28,7 +28,8 @@
         <a v-for="l in toc" :key="l.id" :href="`#${l.id}`" :class="`d${l.depth}`">{{ l.text }}</a>
       </details>
 
-      <ContentRenderer :value="page" class="prose" />
+      <!-- The article is static HTML: skip hydrating thousands of nodes. -->
+      <LazyContentRenderer hydrate-never :value="page" class="prose" />
     </article>
 
     <aside v-if="toc.length" class="toc" aria-label="On this page">
@@ -61,7 +62,7 @@ if (!page.value) {
 
 const { data: docs } = await useDocsList();
 
-useSeoMeta({
+usePageMeta({
   title: () => `${page.value?.title} Docs`,
   description: () => page.value?.description,
 });
