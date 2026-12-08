@@ -10,9 +10,25 @@
 </template>
 
 <script setup>
+initTheme();
+
+const SITE = "https://bcc-scripts.com";
+const route = useRoute();
+const canonical = computed(() => SITE + (route.path === "/" ? "/" : route.path.replace(/\/+$/, "")));
+
 useSeoMeta({
   description:
     "Free, open-source RedM scripts and developer tools from Bryce Canyon County Scripts (BCC).",
+  ogType: "website",
+  ogUrl: canonical,
+  ogLocale: "en_US",
+  ogImageAlt: "BCC Scripts badge: a crow perched above the canyon",
+  twitterCard: "summary",
+  twitterImage: `${SITE}/logo.png`,
+});
+
+useHead({
+  link: [{ rel: "canonical", href: canonical }],
 });
 </script>
 
