@@ -1,4 +1,63 @@
 /* ------------------------------------------------------------------
+   Fonts: self-hosted latin subsets (Inter, Bitter, JetBrains Mono, all
+   SIL OFL). The latin files are preloaded in nuxt.config.ts.
+------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/inter-latin-ext.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/inter-latin.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Bitter Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/bitter-latin-ext.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Bitter Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/bitter-latin.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "JetBrains Mono Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  src: url("/fonts/jetbrains-mono-latin-ext.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "JetBrains Mono Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  src: url("/fonts/jetbrains-mono-latin.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* ------------------------------------------------------------------
    BCC Scripts theme
    Palette pulled from the BCC badge: parchment, rust, slate teal and
    the deep umber of a canyon at dusk.
@@ -15,7 +74,7 @@
   --ink: #f4e9d3;
   --text: #dccdb4;
   --muted: #a8937a;
-  --faint: #7c6a57;
+  --faint: #9a8670;
 
   --rust: #d4743a;
   --rust-hi: #ea8f56;
@@ -37,7 +96,87 @@
   --wrap: 1180px;
   --header-h: 68px;
 
+  --bg-rgb: 21 16 12;
+  --tint-rgb: 244 233 211;
+  --code-ink: var(--parchment);
+  --lift: 0 22px 44px -18px rgba(0, 0, 0, 0.7);
+  --spot: rgba(232, 178, 99, 0.09);
+  --hero-shade: rgba(0, 0, 0, 0.5);
+
   color-scheme: dark;
+}
+
+/* Day: sun-bleached parchment and canyon rust. */
+html.light {
+  --bg: #f6efe2;
+  --bg-raise: #efe6d5;
+  --surface: #fffaf0;
+  --surface-2: #f4ebdc;
+  --line: #e3d5bd;
+  --line-strong: #cdb898;
+
+  --ink: #24180f;
+  --text: #3f3026;
+  --muted: #6d5a48;
+  --faint: #735f4c;
+
+  --rust: #cf6a2e;
+  --rust-hi: #964516;
+  --rust-lo: #f0c3a3;
+  --teal: #3f8592;
+  --teal-hi: #2c6874;
+  --teal-lo: #cfe5e8;
+  --sun: #94530f;
+
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 14px 34px -22px rgba(80, 45, 15, 0.38);
+  --bg-rgb: 246 239 226;
+  --tint-rgb: 70 45 22;
+  --code-ink: #7a3a14;
+  --lift: 0 24px 40px -22px rgba(80, 45, 15, 0.42);
+  --spot: rgba(207, 106, 46, 0.1);
+  --hero-shade: rgba(255, 248, 235, 0.55);
+
+  color-scheme: light;
+}
+
+/* Cross-fade colours when the theme flips. */
+html.theme-switching,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition:
+    background-color 0.6s ease,
+    color 0.6s ease,
+    border-color 0.6s ease,
+    fill 0.9s ease,
+    stop-color 0.9s ease,
+    opacity 1s ease !important;
+}
+
+/* Header theme toggle: the sun rises as the moon sets. */
+.theme-toggle .ti {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transition:
+    transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1),
+    opacity 0.35s;
+}
+
+.theme-toggle .ti-sun {
+  transform: translateY(120%) rotate(-90deg);
+  opacity: 0;
+}
+
+html.light .theme-toggle .ti-sun {
+  transform: none;
+  opacity: 1;
+}
+
+html.light .theme-toggle .ti-moon {
+  transform: translateY(-120%) rotate(60deg);
+  opacity: 0;
 }
 
 *,
@@ -246,14 +385,14 @@ pre {
 }
 
 .btn-ghost {
-  background: rgba(244, 233, 211, 0.04);
+  background: rgb(var(--tint-rgb) / 0.04);
   border-color: var(--line-strong);
   color: var(--ink);
 }
 
 .btn-ghost:hover {
   border-color: var(--muted);
-  background: rgba(244, 233, 211, 0.08);
+  background: rgb(var(--tint-rgb) / 0.08);
   color: var(--ink);
 }
 
@@ -313,7 +452,11 @@ pre {
 .chip .count {
   font-family: var(--font-mono);
   font-size: 12px;
-  opacity: 0.6;
+  color: var(--faint);
+}
+
+.chip[aria-pressed="true"] .count {
+  color: #5a4636;
 }
 
 .pill {
@@ -326,7 +469,7 @@ pre {
   font: 600 11px/1 var(--font-mono);
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  background: rgba(244, 233, 211, 0.06);
+  background: rgb(var(--tint-rgb) / 0.06);
   border: 1px solid var(--line-strong);
   color: var(--muted);
 }
@@ -352,6 +495,19 @@ pre {
 .pill-standalone {
   color: #c9c3a3;
   border-color: rgba(201, 195, 163, 0.3);
+}
+
+html.light .pill-vorp {
+  color: #94530f;
+}
+
+html.light .pill-rsg {
+  color: #a43c2a;
+}
+
+html.light .pill-standalone {
+  color: #676045;
+  border-color: rgba(103, 96, 69, 0.3);
 }
 
 /* ------------------------------------------------------------------
@@ -427,12 +583,47 @@ pre {
 }
 
 .card-hover {
-  transition: border-color 0.2s, transform 0.2s;
+  transition:
+    border-color 0.3s,
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.45s;
 }
 
 .card-hover:hover {
   border-color: var(--line-strong);
-  transform: translateY(-2px);
+  transform: translateY(-4px);
+  box-shadow: var(--lift), 0 0 0 1px rgba(232, 178, 99, 0.06);
+}
+
+/* Warm spotlight that follows the cursor (set by plugins/motion.js). */
+.card-hover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 0%), var(--spot), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.card-hover.lit::after {
+  opacity: 1;
+}
+
+/* Scroll reveal (v-reveal). Only applied in the browser, below the fold. */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
 }
 
 /* ------------------------------------------------------------------
@@ -532,9 +723,9 @@ pre {
 .prose :not(pre) > code {
   padding: 0.15em 0.4em;
   border-radius: 6px;
-  background: rgba(244, 233, 211, 0.07);
+  background: rgb(var(--tint-rgb) / 0.07);
   border: 1px solid var(--line);
-  color: var(--parchment);
+  color: var(--code-ink);
   font-size: 0.86em;
 }
 
@@ -544,6 +735,7 @@ pre {
   border-radius: var(--radius-sm);
   border: 1px solid var(--line);
   background: #110d0a !important;
+  color: #dccdb4;
   font-size: 13.5px;
   line-height: 1.65;
 }
