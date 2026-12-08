@@ -32,7 +32,7 @@ To get started with development on bcc-website, please follow these steps:
 
 4. Start the development server.
 
-5. Open http://localhost:3000 in your browser to view the application.
+5. Open http://localhost:3000 in your browser (Node.js 22.5+ required) to view the application.
 
 ## Pull Request Guidelines
 
