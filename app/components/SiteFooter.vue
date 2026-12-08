@@ -3,7 +3,7 @@
     <div class="wrap grid">
       <div class="about">
         <NuxtLink to="/" class="brand">
-          <img src="/logo.png" alt="" width="48" height="48" />
+          <img src="/logo-96.webp" alt="" width="48" height="48" loading="lazy" decoding="async" />
           <span>Bryce Canyon County Scripts</span>
         </NuxtLink>
         <p>
@@ -117,6 +117,9 @@ const version = pkg.version || "0.0.0";
 
 .legal a {
   color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 3px;
 }
 
 .legal a:hover {

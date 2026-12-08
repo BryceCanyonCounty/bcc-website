@@ -47,6 +47,9 @@ const brands = {
 // Line icons drawn for this site on a 24px grid.
 const lines = {
   menu: '<path d="M4 7h16M4 12h16M4 17h10"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
+  moon: '<path d="M19.5 14.2A8 8 0 0 1 9.8 4.5a8 8 0 1 0 9.7 9.7Z"/>',
+  feather: '<path d="M19.5 4.5c-6 0-11 4.5-11 11v4"/><path d="M19.5 4.5c0 7-4.5 11-11 11"/><path d="M8.5 19.5 5 21"/><path d="M12 12l-3.5 3.5"/>',
   close: '<path d="m6 6 12 12M18 6 6 18"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
